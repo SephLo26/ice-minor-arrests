@@ -1,0 +1,115 @@
+/* 	If you choose to create a mixed (vertical/horizontal) layout for your final project,
+	you will need the two "CSS grid" selectors below. In your HTML document, wrap whatever
+	content you want to follow the grid in a <div> with the class "wrapper." Then in the
+	selectors below, specify what settings you want for "grid-template-columns," "gap,"
+	and "max-width." You can also apply other properties to both the "wrapper" and
+	"@media" selectors that are needed for your design.  */
+body {
+    background-color: #F7F6F2;
+    color: #202020;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+/* MAIN ARTICLE CONTENT */
+
+.article-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADLINE SECTION */
+
+.article-header {
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.deck {
+    font-size: 21px;
+    line-height: 1.5;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.byline {
+    font-size: 14px;
+    font-weight: bold;
+    color: #762D36;
+    border-top: 1px solid #cccccc;
+    padding-top: 15px;
+}
+
+/* ARTICLE TEXT */
+
+.story-text {
+    max-width: 680px;
+    margin: 35px auto;
+}
+
+.story-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* DATA VISUALIZATIONS */
+
+.visualization {
+    max-width: 550px;
+    margin: 45px auto;
+}
+
+.visualization iframe {
+    width: 100%;
+    border: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .deck {
+        font-size: 18px;
+    }
+
+    .story-text p {
+        font-size: 17px;
+    }
+
+    .article-header {
+        margin: 25px auto;
+    }
+
+}
+
+.wrapper {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;  /*  <= Edit this setting per your design.  */
+	gap: 20px;  /*  <= Edit this setting per your design.  */
+}
+
+@media (max-width: 700px) {  /*  <= 700px is a good default "breakpoint," but you can adjust as needed.  */
+	.wrapper {
+		grid-template-columns: 1fr;
+	}
+}
+
+/*  Input the rest of your CSS below.  */
+
